@@ -1,0 +1,284 @@
+SLF4J: Class path contains multiple SLF4J bindings.
+SLF4J: Found binding in [jar:file:/usr/lib/zookeeper/lib/slf4j-log4j12-1.7.5.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: Found binding in [jar:file:/usr/lib/flume-ng/lib/slf4j-log4j12-1.7.5.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: Found binding in [jar:file:/usr/lib/parquet/lib/slf4j-log4j12-1.7.5.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: Found binding in [jar:file:/usr/lib/avro/avro-tools-1.7.6-cdh5.13.0.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: See http://www.slf4j.org/codes.html#multiple_bindings for an explanation.
+SLF4J: Actual binding is of type [org.slf4j.impl.Log4jLoggerFactory]
+26/11/30 06:55:03 INFO spark.SparkContext: Running Spark version 1.6.0
+26/11/30 06:55:03 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/11/30 06:55:03 INFO spark.SecurityManager: Changing view acls to: cloudera
+26/11/30 06:55:03 INFO spark.SecurityManager: Changing modify acls to: cloudera
+26/11/30 06:55:03 INFO spark.SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: Set(cloudera); users with modify permissions: Set(cloudera)
+26/11/30 06:55:03 INFO util.Utils: Successfully started service 'sparkDriver' on port 41244.
+26/11/30 06:55:03 INFO slf4j.Slf4jLogger: Slf4jLogger started
+26/11/30 06:55:04 INFO Remoting: Starting remoting
+26/11/30 06:55:04 INFO Remoting: Remoting started; listening on addresses :[akka.tcp://sparkDriverActorSystem@10.0.2.15:53303]
+26/11/30 06:55:04 INFO Remoting: Remoting now listens on addresses: [akka.tcp://sparkDriverActorSystem@10.0.2.15:53303]
+26/11/30 06:55:04 INFO util.Utils: Successfully started service 'sparkDriverActorSystem' on port 53303.
+26/11/30 06:55:04 INFO spark.SparkEnv: Registering MapOutputTracker
+26/11/30 06:55:04 INFO spark.SparkEnv: Registering BlockManagerMaster
+26/11/30 06:55:04 INFO storage.DiskBlockManager: Created local directory at /tmp/blockmgr-e4bd20ab-f034-4be1-b021-0e7817ddb61a
+26/11/30 06:55:04 INFO storage.MemoryStore: MemoryStore started with capacity 530.3 MB
+26/11/30 06:55:04 INFO spark.SparkEnv: Registering OutputCommitCoordinator
+26/11/30 06:55:04 INFO server.Server: jetty-8.y.z-SNAPSHOT
+26/11/30 06:55:04 INFO server.AbstractConnector: Started SelectChannelConnector@0.0.0.0:4040
+26/11/30 06:55:04 INFO util.Utils: Successfully started service 'SparkUI' on port 4040.
+26/11/30 06:55:04 INFO ui.SparkUI: Started SparkUI at http://10.0.2.15:4040
+26/11/30 06:55:04 INFO util.Utils: Copying /media/sf_Project/spark/stream_spikes.py to /tmp/spark-7f17914b-7429-4075-a5c7-1055f6c11e05/userFiles-d81ffac6-9991-422f-ba2e-f835ccfb1a85/stream_spikes.py
+26/11/30 06:55:04 INFO spark.SparkContext: Added file file:/media/sf_Project/spark/stream_spikes.py at file:/media/sf_Project/spark/stream_spikes.py with timestamp 1796050504708
+26/11/30 06:55:04 INFO util.Utils: Copying /media/sf_Project/spark/spike_rule.py to /tmp/spark-7f17914b-7429-4075-a5c7-1055f6c11e05/userFiles-d81ffac6-9991-422f-ba2e-f835ccfb1a85/spike_rule.py
+26/11/30 06:55:04 INFO spark.SparkContext: Added file file:/media/sf_Project/spark/spike_rule.py at file:/media/sf_Project/spark/spike_rule.py with timestamp 1796050504735
+26/11/30 06:55:04 INFO executor.Executor: Starting executor ID driver on host localhost
+26/11/30 06:55:04 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 33548.
+26/11/30 06:55:04 INFO netty.NettyBlockTransferService: Server created on 33548
+26/11/30 06:55:04 INFO storage.BlockManagerMaster: Trying to register BlockManager
+26/11/30 06:55:04 INFO storage.BlockManagerMasterEndpoint: Registering block manager localhost:33548 with 530.3 MB RAM, BlockManagerId(driver, localhost, 33548)
+26/11/30 06:55:04 INFO storage.BlockManagerMaster: Registered BlockManager
+  warm-up BTCUSDT 12:00 trades=4317   volume=9.32       range=0.076%
+  warm-up ETHUSDT 12:00 trades=1589   volume=344.63     range=0.138%
+  warm-up BTCUSDT 12:01 trades=5354   volume=6.19       range=0.133%
+  warm-up BTCUSDT 12:02 trades=7345   volume=27.18      range=0.185%
+  warm-up ETHUSDT 12:01 trades=1314   volume=191.08     range=0.167%
+  warm-up ETHUSDT 12:02 trades=1671   volume=426.51     range=0.242%
+  warm-up BTCUSDT 12:03 trades=5131   volume=12.45      range=0.086%
+  warm-up BTCUSDT 12:04 trades=6178   volume=31.26      range=0.226%
+  warm-up ETHUSDT 12:03 trades=1893   volume=405.14     range=0.100%
+  warm-up ETHUSDT 12:04 trades=3061   volume=714.09     range=0.411%
+  warm-up BTCUSDT 12:05 trades=6981   volume=103.97     range=0.211%
+  warm-up BTCUSDT 12:06 trades=9694   volume=26.31      range=0.222%
+  warm-up ETHUSDT 12:05 trades=4664   volume=449.63     range=0.293%
+  warm-up ETHUSDT 12:06 trades=5198   volume=471.99     range=0.264%
+  warm-up BTCUSDT 12:07 trades=11934  volume=119.37     range=0.291%
+  warm-up BTCUSDT 12:08 trades=11317  volume=41.66      range=0.159%
+  warm-up ETHUSDT 12:07 trades=8411   volume=1141.36    range=0.388%
+  warm-up ETHUSDT 12:08 trades=6604   volume=736.85     range=0.201%
+  warm-up BTCUSDT 12:09 trades=7610   volume=21.18      range=0.262%
+  warm-up BTCUSDT 12:10 trades=6417   volume=11.16      range=0.187%
+  warm-up ETHUSDT 12:09 trades=4590   volume=528.61     range=0.330%
+  warm-up ETHUSDT 12:10 trades=4983   volume=160.78     range=0.197%
+  warm-up BTCUSDT 12:11 trades=4412   volume=14.91      range=0.070%
+  warm-up BTCUSDT 12:12 trades=8216   volume=9.73       range=0.105%
+  warm-up ETHUSDT 12:11 trades=6381   volume=206.46     range=0.104%
+  warm-up ETHUSDT 12:12 trades=1457   volume=144.01     range=0.137%
+  warm-up BTCUSDT 12:13 trades=7513   volume=19.75      range=0.127%
+  warm-up BTCUSDT 12:14 trades=4826   volume=9.57       range=0.114%
+  warm-up ETHUSDT 12:13 trades=1637   volume=187.83     range=0.112%
+  warm-up ETHUSDT 12:14 trades=1219   volume=190.54     range=0.188%
+  warm-up BTCUSDT 12:15 trades=7472   volume=20.27      range=0.119%
+  warm-up BTCUSDT 12:16 trades=5445   volume=9.92       range=0.135%
+  warm-up ETHUSDT 12:15 trades=1923   volume=452.58     range=0.184%
+  warm-up ETHUSDT 12:16 trades=1882   volume=214.25     range=0.163%
+  warm-up BTCUSDT 12:17 trades=4677   volume=9.17       range=0.097%
+  warm-up BTCUSDT 12:18 trades=6392   volume=11.03      range=0.122%
+  warm-up ETHUSDT 12:17 trades=1624   volume=170.30     range=0.135%
+  warm-up ETHUSDT 12:18 trades=2341   volume=297.40     range=0.229%
+  warm-up BTCUSDT 12:19 trades=5356   volume=12.06      range=0.115%
+  warm-up BTCUSDT 12:20 trades=4644   volume=6.50       range=0.090%
+  warm-up ETHUSDT 12:19 trades=1206   volume=148.54     range=0.129%
+  warm-up ETHUSDT 12:20 trades=1557   volume=127.21     range=0.101%
+  warm-up BTCUSDT 12:21 trades=4849   volume=7.31       range=0.070%
+  warm-up BTCUSDT 12:22 trades=6570   volume=17.08      range=0.116%
+  warm-up ETHUSDT 12:21 trades=1331   volume=132.35     range=0.099%
+  warm-up ETHUSDT 12:22 trades=1261   volume=123.37     range=0.093%
+  warm-up BTCUSDT 12:23 trades=5717   volume=11.22      range=0.079%
+  warm-up BTCUSDT 12:24 trades=3680   volume=24.65      range=0.079%
+  warm-up ETHUSDT 12:23 trades=1524   volume=269.95     range=0.114%
+  warm-up ETHUSDT 12:24 trades=1033   volume=80.41      range=0.103%
+  warm-up BTCUSDT 12:25 trades=3868   volume=7.06       range=0.089%
+  warm-up BTCUSDT 12:26 trades=5122   volume=13.31      range=0.091%
+  warm-up ETHUSDT 12:25 trades=1773   volume=115.37     range=0.143%
+  warm-up ETHUSDT 12:26 trades=1676   volume=155.28     range=0.120%
+  warm-up BTCUSDT 12:27 trades=5955   volume=10.61      range=0.181%
+  warm-up BTCUSDT 12:28 trades=3714   volume=7.58       range=0.083%
+  warm-up ETHUSDT 12:27 trades=1774   volume=246.44     range=0.207%
+  warm-up ETHUSDT 12:28 trades=1284   volume=204.53     range=0.101%
+  warm-up BTCUSDT 12:29 trades=4105   volume=6.35       range=0.092%
+  warm-up BTCUSDT 12:30 trades=5395   volume=15.24      range=0.235%
+  warm-up ETHUSDT 12:29 trades=1226   volume=210.64     range=0.103%
+  warm-up ETHUSDT 12:30 trades=1541   volume=121.34     range=0.248%
+  warm-up BTCUSDT 12:31 trades=3056   volume=7.30       range=0.058%
+  warm-up BTCUSDT 12:32 trades=3945   volume=11.34      range=0.128%
+  warm-up ETHUSDT 12:31 trades=1968   volume=155.59     range=0.096%
+  warm-up ETHUSDT 12:32 trades=1504   volume=290.18     range=0.141%
+  warm-up BTCUSDT 12:33 trades=5573   volume=7.25       range=0.128%
+  warm-up BTCUSDT 12:34 trades=5410   volume=19.21      range=0.177%
+  warm-up ETHUSDT 12:33 trades=2073   volume=151.16     range=0.193%
+  warm-up ETHUSDT 12:34 trades=1736   volume=205.09     range=0.232%
+  warm-up BTCUSDT 12:35 trades=5297   volume=17.39      range=0.149%
+  warm-up BTCUSDT 12:36 trades=5509   volume=8.96       range=0.098%
+  warm-up ETHUSDT 12:35 trades=1686   volume=151.54     range=0.164%
+  warm-up ETHUSDT 12:36 trades=1545   volume=125.68     range=0.124%
+  warm-up BTCUSDT 12:37 trades=4566   volume=6.67       range=0.061%
+  warm-up BTCUSDT 12:38 trades=3006   volume=6.67       range=0.040%
+  warm-up ETHUSDT 12:37 trades=1095   volume=204.74     range=0.091%
+  warm-up ETHUSDT 12:38 trades=1293   volume=93.66      range=0.052%
+  warm-up BTCUSDT 12:39 trades=4165   volume=8.10       range=0.097%
+  warm-up BTCUSDT 12:40 trades=3995   volume=9.35       range=0.094%
+  warm-up ETHUSDT 12:39 trades=1225   volume=115.65     range=0.118%
+  warm-up ETHUSDT 12:40 trades=1507   volume=171.31     range=0.071%
+  warm-up BTCUSDT 12:41 trades=3203   volume=16.20      range=0.039%
+  warm-up BTCUSDT 12:42 trades=4374   volume=6.52       range=0.115%
+  warm-up ETHUSDT 12:41 trades=3399   volume=123.92     range=0.049%
+  warm-up ETHUSDT 12:42 trades=4621   volume=330.14     range=0.124%
+  warm-up BTCUSDT 12:43 trades=5832   volume=9.44       range=0.094%
+  warm-up BTCUSDT 12:44 trades=4258   volume=11.93      range=0.094%
+  warm-up ETHUSDT 12:43 trades=1785   volume=295.25     range=0.094%
+  warm-up ETHUSDT 12:44 trades=1354   volume=82.79      range=0.107%
+  warm-up BTCUSDT 12:45 trades=2656   volume=15.99      range=0.040%
+  warm-up BTCUSDT 12:46 trades=6748   volume=9.28       range=0.114%
+  warm-up ETHUSDT 12:45 trades=1129   volume=149.04     range=0.055%
+  warm-up ETHUSDT 12:46 trades=1663   volume=161.96     range=0.106%
+  warm-up BTCUSDT 12:47 trades=4655   volume=10.54      range=0.102%
+  warm-up BTCUSDT 12:48 trades=3866   volume=8.12       range=0.063%
+  warm-up ETHUSDT 12:47 trades=1686   volume=153.54     range=0.120%
+  warm-up ETHUSDT 12:48 trades=1428   volume=156.36     range=0.072%
+  warm-up BTCUSDT 12:49 trades=4978   volume=11.22      range=0.053%
+  warm-up BTCUSDT 12:50 trades=2562   volume=6.49       range=0.166%
+  warm-up ETHUSDT 12:49 trades=1754   volume=170.80     range=0.068%
+  warm-up ETHUSDT 12:50 trades=1415   volume=171.53     range=0.225%
+  warm-up BTCUSDT 12:51 trades=3782   volume=6.15       range=0.072%
+  warm-up BTCUSDT 12:52 trades=3317   volume=3.60       range=0.050%
+  warm-up ETHUSDT 12:51 trades=1322   volume=152.62     range=0.096%
+  warm-up ETHUSDT 12:52 trades=982    volume=105.39     range=0.077%
+  warm-up BTCUSDT 12:53 trades=5243   volume=28.70      range=0.173%
+  warm-up BTCUSDT 12:54 trades=3828   volume=8.65       range=0.093%
+  warm-up ETHUSDT 12:53 trades=1794   volume=179.27     range=0.227%
+  warm-up ETHUSDT 12:54 trades=1447   volume=117.82     range=0.088%
+  warm-up BTCUSDT 12:55 trades=3978   volume=4.73       range=0.093%
+  warm-up BTCUSDT 12:56 trades=3571   volume=5.24       range=0.084%
+  warm-up ETHUSDT 12:55 trades=1330   volume=119.72     range=0.099%
+  warm-up ETHUSDT 12:56 trades=1200   volume=160.37     range=0.100%
+  warm-up BTCUSDT 12:57 trades=4567   volume=7.55       range=0.098%
+  warm-up BTCUSDT 12:58 trades=3569   volume=26.95      range=0.112%
+  warm-up ETHUSDT 12:57 trades=1256   volume=144.61     range=0.098%
+  warm-up ETHUSDT 12:58 trades=865    volume=92.77      range=0.117%
+  warm-up BTCUSDT 12:59 trades=2755   volume=5.47       range=0.041%
+          BTCUSDT 13:00 trades=7096   volume=9.83       range=0.080%
+  warm-up ETHUSDT 12:59 trades=744    volume=100.51     range=0.063%
+          ETHUSDT 13:00 trades=1752   volume=219.91     range=0.109%
+          BTCUSDT 13:01 trades=5596   volume=9.73       range=0.142%
+          BTCUSDT 13:02 trades=5791   volume=4.69       range=0.035%
+          ETHUSDT 13:01 trades=2094   volume=230.68     range=0.141%
+          ETHUSDT 13:02 trades=1630   volume=151.94     range=0.080%
+          BTCUSDT 13:03 trades=4841   volume=5.65       range=0.127%
+          BTCUSDT 13:04 trades=5196   volume=4.18       range=0.078%
+          ETHUSDT 13:03 trades=5779   volume=136.04     range=0.159%
+          ETHUSDT 13:04 trades=2270   volume=136.23     range=0.114%
+          BTCUSDT 13:05 trades=4509   volume=6.13       range=0.102%
+          BTCUSDT 13:06 trades=3885   volume=7.03       range=0.085%
+          ETHUSDT 13:05 trades=1710   volume=185.99     range=0.146%
+          ETHUSDT 13:06 trades=1390   volume=252.07     range=0.137%
+          BTCUSDT 13:07 trades=4502   volume=6.80       range=0.094%
+          BTCUSDT 13:08 trades=3864   volume=4.94       range=0.043%
+          ETHUSDT 13:07 trades=1176   volume=98.32      range=0.093%
+          ETHUSDT 13:08 trades=1120   volume=110.22     range=0.043%
+          BTCUSDT 13:09 trades=4938   volume=7.16       range=0.076%
+          BTCUSDT 13:10 trades=5401   volume=4.87       range=0.061%
+          ETHUSDT 13:09 trades=1658   volume=198.35     range=0.142%
+          ETHUSDT 13:10 trades=1385   volume=158.82     range=0.108%
+          BTCUSDT 13:11 trades=4851   volume=6.14       range=0.130%
+*** ALERT BTCUSDT 13:12 trades=4988   volume=21.48      range=0.224%  [PRICE spike]
+          ETHUSDT 13:11 trades=1541   volume=220.88     range=0.245%
+*** ALERT ETHUSDT 13:12 trades=1869   volume=581.01     range=0.299%  [VOLUME + PRICE spike]
+          BTCUSDT 13:13 trades=5040   volume=14.06      range=0.126%
+          BTCUSDT 13:14 trades=3861   volume=16.72      range=0.059%
+*** ALERT ETHUSDT 13:13 trades=1834   volume=457.05     range=0.182%  [VOLUME spike]
+          ETHUSDT 13:14 trades=1704   volume=244.43     range=0.069%
+          BTCUSDT 13:15 trades=4883   volume=9.40       range=0.101%
+          BTCUSDT 13:16 trades=5765   volume=5.89       range=0.114%
+          ETHUSDT 13:15 trades=1904   volume=275.27     range=0.166%
+          ETHUSDT 13:16 trades=2415   volume=326.93     range=0.127%
+          BTCUSDT 13:17 trades=4451   volume=3.44       range=0.076%
+          BTCUSDT 13:18 trades=6444   volume=9.90       range=0.098%
+          ETHUSDT 13:17 trades=1371   volume=150.17     range=0.166%
+          ETHUSDT 13:18 trades=2438   volume=264.15     range=0.109%
+          BTCUSDT 13:19 trades=4503   volume=7.60       range=0.136%
+          BTCUSDT 13:20 trades=4058   volume=6.40       range=0.086%
+          ETHUSDT 13:19 trades=1604   volume=189.27     range=0.187%
+          ETHUSDT 13:20 trades=2594   volume=339.34     range=0.090%
+          BTCUSDT 13:21 trades=3845   volume=6.50       range=0.075%
+*** ALERT BTCUSDT 13:22 trades=5860   volume=52.51      range=0.282%  [VOLUME + PRICE spike]
+          ETHUSDT 13:21 trades=2824   volume=421.37     range=0.081%
+*** ALERT ETHUSDT 13:22 trades=4111   volume=318.15     range=0.332%  [PRICE spike]
+          BTCUSDT 13:23 trades=4812   volume=13.88      range=0.100%
+          BTCUSDT 13:24 trades=3536   volume=7.87       range=0.132%
+          ETHUSDT 13:23 trades=3818   volume=278.98     range=0.128%
+          ETHUSDT 13:24 trades=2782   volume=131.52     range=0.163%
+          BTCUSDT 13:25 trades=6572   volume=12.08      range=0.174%
+          BTCUSDT 13:26 trades=5341   volume=8.65       range=0.114%
+          ETHUSDT 13:25 trades=6344   volume=255.32     range=0.247%
+          ETHUSDT 13:26 trades=4034   volume=172.56     range=0.123%
+          BTCUSDT 13:27 trades=3342   volume=5.76       range=0.057%
+          BTCUSDT 13:28 trades=4022   volume=6.52       range=0.093%
+          ETHUSDT 13:27 trades=1203   volume=162.11     range=0.086%
+          ETHUSDT 13:28 trades=1367   volume=172.10     range=0.103%
+          BTCUSDT 13:29 trades=4817   volume=13.40      range=0.104%
+          BTCUSDT 13:30 trades=5887   volume=12.39      range=0.129%
+          ETHUSDT 13:29 trades=1341   volume=272.92     range=0.171%
+*** ALERT ETHUSDT 13:30 trades=1869   volume=630.81     range=0.174%  [VOLUME spike]
+          BTCUSDT 13:31 trades=7436   volume=19.46      range=0.145%
+          BTCUSDT 13:32 trades=5488   volume=13.00      range=0.088%
+*** ALERT ETHUSDT 13:31 trades=6618   volume=757.52     range=0.173%  [VOLUME spike]
+          ETHUSDT 13:32 trades=1651   volume=244.77     range=0.130%
+          BTCUSDT 13:33 trades=6564   volume=18.62      range=0.129%
+          BTCUSDT 13:34 trades=4529   volume=10.18      range=0.105%
+          ETHUSDT 13:33 trades=1356   volume=111.10     range=0.146%
+*** ALERT ETHUSDT 13:34 trades=2861   volume=745.33     range=0.132%  [VOLUME spike]
+          BTCUSDT 13:35 trades=5002   volume=7.50       range=0.106%
+          BTCUSDT 13:36 trades=4827   volume=8.99       range=0.094%
+          ETHUSDT 13:35 trades=4623   volume=549.61     range=0.164%
+          ETHUSDT 13:36 trades=4411   volume=137.69     range=0.131%
+          BTCUSDT 13:37 trades=6127   volume=13.74      range=0.116%
+          BTCUSDT 13:38 trades=5790   volume=9.19       range=0.125%
+          ETHUSDT 13:37 trades=2906   volume=152.58     range=0.130%
+          ETHUSDT 13:38 trades=1665   volume=360.83     range=0.139%
+          BTCUSDT 13:39 trades=5273   volume=9.17       range=0.105%
+          BTCUSDT 13:40 trades=6006   volume=31.01      range=0.086%
+          ETHUSDT 13:39 trades=1329   volume=241.74     range=0.135%
+          ETHUSDT 13:40 trades=1464   volume=208.91     range=0.130%
+          BTCUSDT 13:41 trades=3823   volume=8.25       range=0.061%
+          BTCUSDT 13:42 trades=4512   volume=21.02      range=0.166%
+          ETHUSDT 13:41 trades=1104   volume=129.26     range=0.096%
+          ETHUSDT 13:42 trades=1771   volume=252.45     range=0.246%
+          BTCUSDT 13:43 trades=5375   volume=7.50       range=0.110%
+*** ALERT BTCUSDT 13:44 trades=5146   volume=89.07      range=0.098%  [VOLUME spike]
+          ETHUSDT 13:43 trades=1971   volume=160.16     range=0.160%
+          ETHUSDT 13:44 trades=2090   volume=191.30     range=0.128%
+          BTCUSDT 13:45 trades=4067   volume=5.69       range=0.098%
+          BTCUSDT 13:46 trades=5590   volume=12.89      range=0.111%
+          ETHUSDT 13:45 trades=7089   volume=395.46     range=0.149%
+          ETHUSDT 13:46 trades=1840   volume=463.65     range=0.150%
+          BTCUSDT 13:47 trades=5895   volume=11.23      range=0.141%
+*** ALERT BTCUSDT 13:48 trades=6708   volume=15.23      range=0.265%  [PRICE spike]
+          ETHUSDT 13:47 trades=1635   volume=299.24     range=0.161%
+*** ALERT ETHUSDT 13:48 trades=2530   volume=524.03     range=0.383%  [PRICE spike]
+          BTCUSDT 13:49 trades=9339   volume=29.15      range=0.236%
+          BTCUSDT 13:50 trades=10247  volume=31.32      range=0.214%
+*** ALERT ETHUSDT 13:49 trades=4353   volume=1287.69    range=0.413%  [VOLUME + PRICE spike]
+*** ALERT ETHUSDT 13:50 trades=12762  volume=1732.94    range=0.420%  [VOLUME + PRICE spike]
+          BTCUSDT 13:51 trades=9829   volume=47.63      range=0.139%
+          BTCUSDT 13:52 trades=7959   volume=13.16      range=0.158%
+          ETHUSDT 13:51 trades=5164   volume=994.63     range=0.232%
+          ETHUSDT 13:52 trades=3377   volume=397.03     range=0.317%
+          BTCUSDT 13:53 trades=7176   volume=10.80      range=0.080%
+          BTCUSDT 13:54 trades=4097   volume=7.24       range=0.100%
+          ETHUSDT 13:53 trades=3094   volume=449.65     range=0.141%
+          ETHUSDT 13:54 trades=2174   volume=226.37     range=0.177%
+          BTCUSDT 13:55 trades=4775   volume=8.81       range=0.118%
+          BTCUSDT 13:56 trades=5411   volume=16.14      range=0.084%
+          ETHUSDT 13:55 trades=2365   volume=233.65     range=0.200%
+          ETHUSDT 13:56 trades=2913   volume=376.45     range=0.133%
+          BTCUSDT 13:57 trades=3400   volume=9.83       range=0.078%
+          BTCUSDT 13:58 trades=3486   volume=12.25      range=0.052%
+          ETHUSDT 13:57 trades=1950   volume=159.51     range=0.143%
+          ETHUSDT 13:58 trades=2300   volume=159.13     range=0.102%
+          BTCUSDT 13:59 trades=1790   volume=6.22       range=0.055%
+          ETHUSDT 13:59 trades=1149   volume=101.88     range=0.084%
+26/11/30 06:57:51 ERROR scheduler.ReceiverTracker: Deregistered receiver for stream 0: Stopped by driver
+
+===== STREAMING SUMMARY =====
+Batches: 61 (every 2 s)
+Trades processed: 918514
+Processing time per batch: median 0.89 s, max 1.48 s
+Minutes tested: 120, alerts: 13

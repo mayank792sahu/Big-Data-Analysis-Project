@@ -1,0 +1,90 @@
+Connecting to namenode via http://quickstart.cloudera:50070/fsck?ugi=cloudera&files=1&blocks=1&path=%2Fuser%2Fcloudera%2Fcrypto%2Ftrades
+FSCK started by cloudera (auth:SIMPLE) from /10.0.2.15 for path /user/cloudera/crypto/trades at Mon Nov 30 07:13:52 PST 2026
+/user/cloudera/crypto/trades <dir>
+/user/cloudera/crypto/trades/symbol=BTCUSDT <dir>
+/user/cloudera/crypto/trades/symbol=BTCUSDT/BTCUSDT-trades-2026-11-16.csv 333602102 bytes, 3 block(s):  OK
+0. BP-1067413441-127.0.0.1-1508775264580:blk_1073742762_1940 len=134217728 Live_repl=1
+1. BP-1067413441-127.0.0.1-1508775264580:blk_1073742763_1941 len=134217728 Live_repl=1
+2. BP-1067413441-127.0.0.1-1508775264580:blk_1073742764_1942 len=65166646 Live_repl=1
+
+/user/cloudera/crypto/trades/symbol=BTCUSDT/BTCUSDT-trades-2026-11-17.csv 348779540 bytes, 3 block(s):  OK
+0. BP-1067413441-127.0.0.1-1508775264580:blk_1073742765_1943 len=134217728 Live_repl=1
+1. BP-1067413441-127.0.0.1-1508775264580:blk_1073742766_1944 len=134217728 Live_repl=1
+2. BP-1067413441-127.0.0.1-1508775264580:blk_1073742767_1945 len=80344084 Live_repl=1
+
+/user/cloudera/crypto/trades/symbol=BTCUSDT/BTCUSDT-trades-2026-11-18.csv 253350575 bytes, 2 block(s):  OK
+0. BP-1067413441-127.0.0.1-1508775264580:blk_1073742768_1946 len=134217728 Live_repl=1
+1. BP-1067413441-127.0.0.1-1508775264580:blk_1073742769_1947 len=119132847 Live_repl=1
+
+/user/cloudera/crypto/trades/symbol=BTCUSDT/BTCUSDT-trades-2026-11-19.csv 274945239 bytes, 3 block(s):  OK
+0. BP-1067413441-127.0.0.1-1508775264580:blk_1073742770_1948 len=134217728 Live_repl=1
+1. BP-1067413441-127.0.0.1-1508775264580:blk_1073742771_1949 len=134217728 Live_repl=1
+2. BP-1067413441-127.0.0.1-1508775264580:blk_1073742772_1950 len=6509783 Live_repl=1
+
+/user/cloudera/crypto/trades/symbol=BTCUSDT/BTCUSDT-trades-2026-11-20.csv 431863109 bytes, 4 block(s):  OK
+0. BP-1067413441-127.0.0.1-1508775264580:blk_1073742773_1951 len=134217728 Live_repl=1
+1. BP-1067413441-127.0.0.1-1508775264580:blk_1073742774_1952 len=134217728 Live_repl=1
+2. BP-1067413441-127.0.0.1-1508775264580:blk_1073742775_1953 len=134217728 Live_repl=1
+3. BP-1067413441-127.0.0.1-1508775264580:blk_1073742776_1954 len=29209925 Live_repl=1
+
+/user/cloudera/crypto/trades/symbol=BTCUSDT/BTCUSDT-trades-2026-11-21.csv 397404056 bytes, 3 block(s):  OK
+0. BP-1067413441-127.0.0.1-1508775264580:blk_1073742777_1955 len=134217728 Live_repl=1
+1. BP-1067413441-127.0.0.1-1508775264580:blk_1073742778_1956 len=134217728 Live_repl=1
+2. BP-1067413441-127.0.0.1-1508775264580:blk_1073742779_1957 len=128968600 Live_repl=1
+
+/user/cloudera/crypto/trades/symbol=BTCUSDT/BTCUSDT-trades-2026-11-22.csv 355546644 bytes, 3 block(s):  OK
+0. BP-1067413441-127.0.0.1-1508775264580:blk_1073742780_1958 len=134217728 Live_repl=1
+1. BP-1067413441-127.0.0.1-1508775264580:blk_1073742781_1959 len=134217728 Live_repl=1
+2. BP-1067413441-127.0.0.1-1508775264580:blk_1073742782_1960 len=87111188 Live_repl=1
+
+/user/cloudera/crypto/trades/symbol=ETHUSDT <dir>
+/user/cloudera/crypto/trades/symbol=ETHUSDT/ETHUSDT-trades-2026-11-16.csv 194446879 bytes, 2 block(s):  OK
+0. BP-1067413441-127.0.0.1-1508775264580:blk_1073742783_1961 len=134217728 Live_repl=1
+1. BP-1067413441-127.0.0.1-1508775264580:blk_1073742784_1962 len=60229151 Live_repl=1
+
+/user/cloudera/crypto/trades/symbol=ETHUSDT/ETHUSDT-trades-2026-11-17.csv 231194336 bytes, 2 block(s):  OK
+0. BP-1067413441-127.0.0.1-1508775264580:blk_1073742785_1963 len=134217728 Live_repl=1
+1. BP-1067413441-127.0.0.1-1508775264580:blk_1073742786_1964 len=96976608 Live_repl=1
+
+/user/cloudera/crypto/trades/symbol=ETHUSDT/ETHUSDT-trades-2026-11-18.csv 175899735 bytes, 2 block(s):  OK
+0. BP-1067413441-127.0.0.1-1508775264580:blk_1073742787_1965 len=134217728 Live_repl=1
+1. BP-1067413441-127.0.0.1-1508775264580:blk_1073742788_1966 len=41682007 Live_repl=1
+
+/user/cloudera/crypto/trades/symbol=ETHUSDT/ETHUSDT-trades-2026-11-19.csv 174662982 bytes, 2 block(s):  OK
+0. BP-1067413441-127.0.0.1-1508775264580:blk_1073742789_1967 len=134217728 Live_repl=1
+1. BP-1067413441-127.0.0.1-1508775264580:blk_1073742790_1968 len=40445254 Live_repl=1
+
+/user/cloudera/crypto/trades/symbol=ETHUSDT/ETHUSDT-trades-2026-11-20.csv 326985453 bytes, 3 block(s):  OK
+0. BP-1067413441-127.0.0.1-1508775264580:blk_1073742791_1969 len=134217728 Live_repl=1
+1. BP-1067413441-127.0.0.1-1508775264580:blk_1073742792_1970 len=134217728 Live_repl=1
+2. BP-1067413441-127.0.0.1-1508775264580:blk_1073742793_1971 len=58549997 Live_repl=1
+
+/user/cloudera/crypto/trades/symbol=ETHUSDT/ETHUSDT-trades-2026-11-21.csv 280520344 bytes, 3 block(s):  OK
+0. BP-1067413441-127.0.0.1-1508775264580:blk_1073742794_1972 len=134217728 Live_repl=1
+1. BP-1067413441-127.0.0.1-1508775264580:blk_1073742795_1973 len=134217728 Live_repl=1
+2. BP-1067413441-127.0.0.1-1508775264580:blk_1073742796_1974 len=12084888 Live_repl=1
+
+/user/cloudera/crypto/trades/symbol=ETHUSDT/ETHUSDT-trades-2026-11-22.csv 146924460 bytes, 2 block(s):  OK
+0. BP-1067413441-127.0.0.1-1508775264580:blk_1073742797_1975 len=134217728 Live_repl=1
+1. BP-1067413441-127.0.0.1-1508775264580:blk_1073742798_1976 len=12706732 Live_repl=1
+
+Status: HEALTHY
+ Total size:	3926125454 B
+ Total dirs:	3
+ Total files:	14
+ Total symlinks:		0
+ Total blocks (validated):	37 (avg. block size 106111498 B)
+ Minimally replicated blocks:	37 (100.0 %)
+ Over-replicated blocks:	0 (0.0 %)
+ Under-replicated blocks:	0 (0.0 %)
+ Mis-replicated blocks:		0 (0.0 %)
+ Default replication factor:	1
+ Average block replication:	1.0
+ Corrupt blocks:		0
+ Missing replicas:		0 (0.0 %)
+ Number of data-nodes:		1
+ Number of racks:		1
+FSCK ended at Mon Nov 30 07:13:52 PST 2026 in 11 milliseconds
+
+
+The filesystem under path '/user/cloudera/crypto/trades' is HEALTHY

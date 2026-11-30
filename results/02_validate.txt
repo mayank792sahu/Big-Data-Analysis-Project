@@ -1,0 +1,112 @@
+
+Logging initialized using configuration in file:/etc/hive/conf.dist/hive-log4j.properties
+OK
+Time taken: 0.289 seconds
+OK
+Time taken: 0.094 seconds
+Query ID = cloudera_20261130060606_0c47e69d-9017-4270-bd7e-a91b541ab285
+Total jobs = 1
+Launching Job 1 out of 1
+Number of reduce tasks not specified. Estimated from input data size: 16
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Starting Job = job_1796046241242_0001, Tracking URL = http://quickstart.cloudera:8088/proxy/application_1796046241242_0001/
+Kill Command = /usr/lib/hadoop/bin/hadoop job  -kill job_1796046241242_0001
+Hadoop job information for Stage-1: number of mappers: 14; number of reducers: 16
+2026-11-30 06:06:14,546 Stage-1 map = 0%,  reduce = 0%
+2026-11-30 06:06:42,750 Stage-1 map = 1%,  reduce = 0%, Cumulative CPU 32.94 sec
+2026-11-30 06:06:47,296 Stage-1 map = 2%,  reduce = 0%, Cumulative CPU 35.95 sec
+2026-11-30 06:15:31,331 Stage-1 map = 2%,  reduce = 0%, Cumulative CPU 546.96 sec
+2026-11-30 06:15:40,226 Stage-1 map = 5%,  reduce = 0%, Cumulative CPU 550.74 sec
+2026-11-30 06:16:03,755 Stage-1 map = 6%,  reduce = 0%, Cumulative CPU 586.94 sec
+2026-11-30 06:16:05,995 Stage-1 map = 8%,  reduce = 0%, Cumulative CPU 590.9 sec
+2026-11-30 06:16:13,165 Stage-1 map = 12%,  reduce = 0%, Cumulative CPU 596.2 sec
+2026-11-30 06:16:22,766 Stage-1 map = 17%,  reduce = 0%, Cumulative CPU 603.86 sec
+2026-11-30 06:16:28,233 Stage-1 map = 23%,  reduce = 0%, Cumulative CPU 643.53 sec
+2026-11-30 06:16:34,535 Stage-1 map = 31%,  reduce = 0%, Cumulative CPU 647.04 sec
+2026-11-30 06:16:35,603 Stage-1 map = 34%,  reduce = 0%, Cumulative CPU 648.17 sec
+2026-11-30 06:16:36,807 Stage-1 map = 38%,  reduce = 0%, Cumulative CPU 648.17 sec
+2026-11-30 06:16:44,483 Stage-1 map = 43%,  reduce = 0%, Cumulative CPU 650.66 sec
+2026-11-30 06:16:54,648 Stage-1 map = 44%,  reduce = 1%, Cumulative CPU 670.53 sec
+2026-11-30 06:17:00,967 Stage-1 map = 52%,  reduce = 2%, Cumulative CPU 677.61 sec
+2026-11-30 06:17:05,225 Stage-1 map = 61%,  reduce = 2%, Cumulative CPU 680.23 sec
+2026-11-30 06:17:06,262 Stage-1 map = 66%,  reduce = 2%, Cumulative CPU 681.77 sec
+2026-11-30 06:17:07,331 Stage-1 map = 71%,  reduce = 3%, Cumulative CPU 683.94 sec
+2026-11-30 06:17:22,130 Stage-1 map = 76%,  reduce = 3%, Cumulative CPU 695.77 sec
+2026-11-30 06:17:23,173 Stage-1 map = 79%,  reduce = 4%, Cumulative CPU 701.78 sec
+2026-11-30 06:17:25,270 Stage-1 map = 88%,  reduce = 4%, Cumulative CPU 704.23 sec
+2026-11-30 06:17:26,304 Stage-1 map = 93%,  reduce = 4%, Cumulative CPU 705.63 sec
+2026-11-30 06:17:29,442 Stage-1 map = 93%,  reduce = 5%, Cumulative CPU 705.69 sec
+2026-11-30 06:17:30,559 Stage-1 map = 100%,  reduce = 8%, Cumulative CPU 708.33 sec
+2026-11-30 06:17:31,717 Stage-1 map = 100%,  reduce = 10%, Cumulative CPU 708.89 sec
+2026-11-30 06:17:32,791 Stage-1 map = 100%,  reduce = 17%, Cumulative CPU 711.19 sec
+2026-11-30 06:17:33,861 Stage-1 map = 100%,  reduce = 19%, Cumulative CPU 712.18 sec
+2026-11-30 06:17:34,983 Stage-1 map = 100%,  reduce = 25%, Cumulative CPU 713.64 sec
+2026-11-30 06:17:36,655 Stage-1 map = 100%,  reduce = 31%, Cumulative CPU 715.31 sec
+2026-11-30 06:17:38,899 Stage-1 map = 100%,  reduce = 38%, Cumulative CPU 717.3 sec
+2026-11-30 06:17:41,131 Stage-1 map = 100%,  reduce = 50%, Cumulative CPU 720.61 sec
+2026-11-30 06:17:42,206 Stage-1 map = 100%,  reduce = 63%, Cumulative CPU 723.32 sec
+2026-11-30 06:17:46,154 Stage-1 map = 100%,  reduce = 69%, Cumulative CPU 725.04 sec
+2026-11-30 06:17:48,388 Stage-1 map = 100%,  reduce = 75%, Cumulative CPU 726.5 sec
+2026-11-30 06:17:49,450 Stage-1 map = 100%,  reduce = 94%, Cumulative CPU 731.05 sec
+2026-11-30 06:17:50,481 Stage-1 map = 100%,  reduce = 100%, Cumulative CPU 732.7 sec
+MapReduce Total cumulative CPU time: 12 minutes 12 seconds 700 msec
+Ended Job = job_1796046241242_0001
+Moving data to: hdfs://quickstart.cloudera:8020/user/hive/warehouse/crypto.db/minute_summary
+Table crypto.minute_summary stats: [numFiles=16, numRows=20160, totalSize=371672, rawDataSize=2640960]
+MapReduce Jobs Launched: 
+Stage-Stage-1: Map: 14  Reduce: 16   Cumulative CPU: 732.7 sec   HDFS Read: 3926411481 HDFS Write: 373000 SUCCESS
+Total MapReduce CPU Time Spent: 12 minutes 12 seconds 700 msec
+OK
+symbol	open_time	high_price	low_price	volume	trade_count
+Time taken: 712.893 seconds
+Query ID = cloudera_20261130061717_53689861-f433-4ea2-b021-fee15e755783
+Total jobs = 2
+Launching Job 1 out of 2
+Number of reduce tasks not specified. Estimated from input data size: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Starting Job = job_1796046241242_0002, Tracking URL = http://quickstart.cloudera:8088/proxy/application_1796046241242_0002/
+Kill Command = /usr/lib/hadoop/bin/hadoop job  -kill job_1796046241242_0002
+Hadoop job information for Stage-1: number of mappers: 2; number of reducers: 1
+2026-11-30 06:18:03,881 Stage-1 map = 0%,  reduce = 0%
+2026-11-30 06:18:10,169 Stage-1 map = 50%,  reduce = 0%, Cumulative CPU 1.77 sec
+2026-11-30 06:18:11,201 Stage-1 map = 100%,  reduce = 0%, Cumulative CPU 3.49 sec
+2026-11-30 06:18:16,391 Stage-1 map = 100%,  reduce = 100%, Cumulative CPU 5.77 sec
+MapReduce Total cumulative CPU time: 5 seconds 770 msec
+Ended Job = job_1796046241242_0002
+Launching Job 2 out of 2
+Number of reduce tasks not specified. Estimated from input data size: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Starting Job = job_1796046241242_0003, Tracking URL = http://quickstart.cloudera:8088/proxy/application_1796046241242_0003/
+Kill Command = /usr/lib/hadoop/bin/hadoop job  -kill job_1796046241242_0003
+Hadoop job information for Stage-2: number of mappers: 1; number of reducers: 1
+2026-11-30 06:18:23,095 Stage-2 map = 0%,  reduce = 0%
+2026-11-30 06:18:28,283 Stage-2 map = 100%,  reduce = 0%, Cumulative CPU 0.7 sec
+2026-11-30 06:18:33,620 Stage-2 map = 100%,  reduce = 100%, Cumulative CPU 1.75 sec
+MapReduce Total cumulative CPU time: 1 seconds 750 msec
+Ended Job = job_1796046241242_0003
+MapReduce Jobs Launched: 
+Stage-Stage-1: Map: 2  Reduce: 1   Cumulative CPU: 5.77 sec   HDFS Read: 3765401 HDFS Write: 162 SUCCESS
+Stage-Stage-2: Map: 1  Reduce: 1   Cumulative CPU: 1.75 sec   HDFS Read: 8062 HDFS Write: 48 SUCCESS
+Total MapReduce CPU Time Spent: 7 seconds 520 msec
+OK
+symbol	minutes_checked	missing_minutes	count_mismatch	high_mismatch	low_mismatch	volume_mismatch
+BTCUSDT	10080	0	0	0	0	0
+ETHUSDT	10080	0	0	0	0	0
+Time taken: 39.15 seconds, Fetched: 2 row(s)
+WARN: The method class org.apache.commons.logging.impl.SLF4JLogFactory#release() was invoked.
+WARN: Please see http://www.slf4j.org/codes.html#release for an explanation.

@@ -1,0 +1,83 @@
+
+Logging initialized using configuration in file:/etc/hive/conf.dist/hive-log4j.properties
+OK
+Time taken: 1.085 seconds
+OK
+Time taken: 0.203 seconds
+Query ID = cloudera_20261130072929_e8fc8f71-2474-474f-b5d1-95c545cf235b
+Total jobs = 1
+Launching Job 1 out of 1
+Number of reduce tasks not specified. Estimated from input data size: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Starting Job = job_1796046241242_0020, Tracking URL = http://quickstart.cloudera:8088/proxy/application_1796046241242_0020/
+Kill Command = /usr/lib/hadoop/bin/hadoop job  -kill job_1796046241242_0020
+Hadoop job information for Stage-1: number of mappers: 1; number of reducers: 1
+2026-11-30 07:29:31,697 Stage-1 map = 0%,  reduce = 0%
+2026-11-30 07:29:41,842 Stage-1 map = 100%,  reduce = 0%, Cumulative CPU 9.36 sec
+2026-11-30 07:29:58,698 Stage-1 map = 100%,  reduce = 100%, Cumulative CPU 18.94 sec
+MapReduce Total cumulative CPU time: 18 seconds 940 msec
+Ended Job = job_1796046241242_0020
+Moving data to: hdfs://quickstart.cloudera:8020/user/hive/warehouse/crypto.db/zscores
+Table crypto.zscores stats: [numFiles=1, numRows=20040, totalSize=954934, rawDataSize=934894]
+MapReduce Jobs Launched: 
+Stage-Stage-1: Map: 1  Reduce: 1   Cumulative CPU: 18.94 sec   HDFS Read: 1322013 HDFS Write: 955011 SUCCESS
+Total MapReduce CPU Time Spent: 18 seconds 940 msec
+OK
+symbol	volume_z	price_z
+Time taken: 50.666 seconds
+Query ID = cloudera_20261130073030_5120c724-ffde-4d66-a482-4772cbd2d8b6
+Total jobs = 2
+Launching Job 1 out of 2
+Number of reduce tasks not specified. Estimated from input data size: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Starting Job = job_1796046241242_0021, Tracking URL = http://quickstart.cloudera:8088/proxy/application_1796046241242_0021/
+Kill Command = /usr/lib/hadoop/bin/hadoop job  -kill job_1796046241242_0021
+Hadoop job information for Stage-1: number of mappers: 1; number of reducers: 1
+2026-11-30 07:30:12,879 Stage-1 map = 0%,  reduce = 0%
+2026-11-30 07:30:26,720 Stage-1 map = 100%,  reduce = 0%, Cumulative CPU 6.15 sec
+2026-11-30 07:30:35,669 Stage-1 map = 100%,  reduce = 100%, Cumulative CPU 8.62 sec
+MapReduce Total cumulative CPU time: 8 seconds 620 msec
+Ended Job = job_1796046241242_0021
+Launching Job 2 out of 2
+Number of reduce tasks determined at compile time: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Starting Job = job_1796046241242_0022, Tracking URL = http://quickstart.cloudera:8088/proxy/application_1796046241242_0022/
+Kill Command = /usr/lib/hadoop/bin/hadoop job  -kill job_1796046241242_0022
+Hadoop job information for Stage-2: number of mappers: 1; number of reducers: 1
+2026-11-30 07:30:51,500 Stage-2 map = 0%,  reduce = 0%
+2026-11-30 07:31:00,347 Stage-2 map = 100%,  reduce = 0%, Cumulative CPU 1.86 sec
+2026-11-30 07:31:10,282 Stage-2 map = 100%,  reduce = 100%, Cumulative CPU 4.9 sec
+MapReduce Total cumulative CPU time: 4 seconds 900 msec
+Ended Job = job_1796046241242_0022
+MapReduce Jobs Launched: 
+Stage-Stage-1: Map: 1  Reduce: 1   Cumulative CPU: 8.62 sec   HDFS Read: 967650 HDFS Write: 385 SUCCESS
+Stage-Stage-2: Map: 1  Reduce: 1   Cumulative CPU: 4.9 sec   HDFS Read: 7462 HDFS Write: 222 SUCCESS
+Total MapReduce CPU Time Spent: 13 seconds 520 msec
+OK
+symbol	k	minutes_tested	volume_spikes	price_spikes	either
+BTCUSDT	2	10020	530	538	875
+BTCUSDT	3	10020	310	227	436
+BTCUSDT	4	10020	210	119	281
+BTCUSDT	5	10020	147	66	186
+ETHUSDT	2	10020	583	530	885
+ETHUSDT	3	10020	312	249	443
+ETHUSDT	4	10020	191	145	263
+ETHUSDT	5	10020	134	75	165
+Time taken: 71.96 seconds, Fetched: 8 row(s)
+WARN: The method class org.apache.commons.logging.impl.SLF4JLogFactory#release() was invoked.
+WARN: Please see http://www.slf4j.org/codes.html#release for an explanation.

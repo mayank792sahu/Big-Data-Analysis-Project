@@ -1,0 +1,7 @@
+experiment,seconds,status
+mr_no_combiner,485,ok
+mr_combiner,39,ok
+mr_in_mapper,28,ok
+orc_convert,114,ok
+query_text,136,ok
+query_orc,88,ok

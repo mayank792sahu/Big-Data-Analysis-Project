@@ -1,0 +1,5 @@
+# Files run inside the Linux VM must keep Unix line endings, even when cloned on Windows
+*.sh text eol=lf
+*.py text eol=lf
+*.pig text eol=lf
+*.hql text eol=lf

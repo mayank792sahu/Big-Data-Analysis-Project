@@ -1,0 +1,2 @@
+3.7 G  3.7 G  /user/cloudera/crypto/trades
+274.4 M  274.4 M  /user/hive/warehouse/crypto.db/trades_orc

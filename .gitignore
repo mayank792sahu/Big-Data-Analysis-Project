@@ -1,0 +1,23 @@
+# Dataset (about 373 MB): recreate with scripts/download_data.py
+data/
+
+# Python and editor files
+__pycache__/
+*.pyc
+.vscode/
+
+# Office lock and temporary files
+~$*
+
+# Working files, not part of the code submission
+Document.docx
+Question.txt
+PLAN.md
+NOTES.md
+
+# Report files contain personal details
+report/*.docx
+report/*.pdf
+
+# Verbose job logs; the result summaries in results/ are kept
+results/log_*.txt

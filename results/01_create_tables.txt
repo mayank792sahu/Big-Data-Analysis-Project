@@ -1,0 +1,35 @@
+
+Logging initialized using configuration in file:/etc/hive/conf.dist/hive-log4j.properties
+OK
+Time taken: 1.158 seconds
+OK
+Time taken: 0.138 seconds
+OK
+Time taken: 0.441 seconds
+OK
+Time taken: 0.174 seconds
+OK
+Partitions not in metastore:	trades:symbol=BTCUSDT	trades:symbol=ETHUSDT
+Repair: Added partition to metastore trades:symbol=BTCUSDT
+Repair: Added partition to metastore trades:symbol=ETHUSDT
+Time taken: 0.358 seconds, Fetched: 3 row(s)
+OK
+Partitions not in metastore:	klines:symbol=BTCUSDT	klines:symbol=ETHUSDT
+Repair: Added partition to metastore klines:symbol=BTCUSDT
+Repair: Added partition to metastore klines:symbol=ETHUSDT
+Time taken: 0.248 seconds, Fetched: 3 row(s)
+OK
+symbol=BTCUSDT
+symbol=ETHUSDT
+Time taken: 0.255 seconds, Fetched: 2 row(s)
+OK
+symbol=BTCUSDT
+symbol=ETHUSDT
+Time taken: 0.07 seconds, Fetched: 2 row(s)
+OK
+6866073815	65351.05	8.4E-4	54.894882	1794787200539904	false	true	BTCUSDT
+6866073816	65351.04	0.05622	3674.0354688	1794787200772858	true	true	BTCUSDT
+6866073817	65351.04	0.13784	9007.9873536	1794787200772888	true	true	BTCUSDT
+Time taken: 0.653 seconds, Fetched: 3 row(s)
+WARN: The method class org.apache.commons.logging.impl.SLF4JLogFactory#release() was invoked.
+WARN: Please see http://www.slf4j.org/codes.html#release for an explanation.

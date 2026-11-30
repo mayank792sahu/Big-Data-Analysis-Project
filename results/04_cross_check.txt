@@ -1,0 +1,63 @@
+
+Logging initialized using configuration in file:/etc/hive/conf.dist/hive-log4j.properties
+OK
+Time taken: 0.363 seconds
+OK
+Time taken: 0.102 seconds
+OK
+Time taken: 0.018 seconds
+OK
+Time taken: 0.016 seconds
+OK
+Time taken: 0.345 seconds
+OK
+Time taken: 0.329 seconds
+OK
+Time taken: 0.216 seconds
+Query ID = cloudera_20261130064747_1a54bd4e-f9f5-4baa-a201-043d82877aae
+Total jobs = 2
+Execution log at: /tmp/cloudera/cloudera_20261130064747_1a54bd4e-f9f5-4baa-a201-043d82877aae.log
+2026-11-30 06:47:37	Starting to launch local task to process map join;	maximum memory = 932184064
+2026-11-30 06:47:38	Dump the side-table for tag: 1 with group count: 20160 into file: file:/tmp/cloudera/33fdec85-7a87-421f-85fb-c1c6be3d1ecd/hive_2026-11-30_06-47-34_805_2268977236637930747-1/-local-10004/HashTable-Stage-6/MapJoin-mapfile01--.hashtable
+2026-11-30 06:47:38	Uploaded 1 File to: file:/tmp/cloudera/33fdec85-7a87-421f-85fb-c1c6be3d1ecd/hive_2026-11-30_06-47-34_805_2268977236637930747-1/-local-10004/HashTable-Stage-6/MapJoin-mapfile01--.hashtable (1235786 bytes)
+2026-11-30 06:47:38	End of local task; Time Taken: 1.017 sec.
+Execution completed successfully
+MapredLocal task succeeded
+Launching Job 1 out of 2
+Number of reduce tasks is set to 0 since there's no reduce operator
+Starting Job = job_1796046241242_0007, Tracking URL = http://quickstart.cloudera:8088/proxy/application_1796046241242_0007/
+Kill Command = /usr/lib/hadoop/bin/hadoop job  -kill job_1796046241242_0007
+Hadoop job information for Stage-6: number of mappers: 4; number of reducers: 0
+2026-11-30 06:47:45,164 Stage-6 map = 0%,  reduce = 0%
+2026-11-30 06:47:51,754 Stage-6 map = 50%,  reduce = 0%, Cumulative CPU 2.38 sec
+2026-11-30 06:47:53,852 Stage-6 map = 100%,  reduce = 0%, Cumulative CPU 9.09 sec
+MapReduce Total cumulative CPU time: 9 seconds 90 msec
+Ended Job = job_1796046241242_0007
+Launching Job 2 out of 2
+Number of reduce tasks not specified. Estimated from input data size: 1
+In order to change the average load for a reducer (in bytes):
+  set hive.exec.reducers.bytes.per.reducer=<number>
+In order to limit the maximum number of reducers:
+  set hive.exec.reducers.max=<number>
+In order to set a constant number of reducers:
+  set mapreduce.job.reduces=<number>
+Starting Job = job_1796046241242_0008, Tracking URL = http://quickstart.cloudera:8088/proxy/application_1796046241242_0008/
+Kill Command = /usr/lib/hadoop/bin/hadoop job  -kill job_1796046241242_0008
+Hadoop job information for Stage-2: number of mappers: 1; number of reducers: 1
+2026-11-30 06:47:59,640 Stage-2 map = 0%,  reduce = 0%
+2026-11-30 06:48:04,901 Stage-2 map = 100%,  reduce = 0%, Cumulative CPU 0.89 sec
+2026-11-30 06:48:10,173 Stage-2 map = 100%,  reduce = 100%, Cumulative CPU 2.31 sec
+MapReduce Total cumulative CPU time: 2 seconds 310 msec
+Ended Job = job_1796046241242_0008
+MapReduce Jobs Launched: 
+Stage-Stage-6: Map: 4   Cumulative CPU: 9.09 sec   HDFS Read: 4575347 HDFS Write: 467 SUCCESS
+Stage-Stage-2: Map: 1  Reduce: 1   Cumulative CPU: 2.31 sec   HDFS Read: 7587 HDFS Write: 44 SUCCESS
+Total MapReduce CPU Time Spent: 11 seconds 400 msec
+OK
+t.tool	rows_compared	mismatches
+mapreduce	20160	0
+pig	20160	0
+spark	20160	0
+Time taken: 37.508 seconds, Fetched: 3 row(s)
+WARN: The method class org.apache.commons.logging.impl.SLF4JLogFactory#release() was invoked.
+WARN: Please see http://www.slf4j.org/codes.html#release for an explanation.
